@@ -2,6 +2,7 @@ import { assetPath } from "@/lib/paths";
 import Image from "next/image";
 import Link from "next/link";
 import { Arrow, Shield, FieldLines } from "@/components/Icon";
+import { mailingListUrl } from "@/lib/mailing-list";
 import { registrationFee } from "@/lib/registration";
 import { site } from "@/lib/site";
 const faqs = [
@@ -36,10 +37,10 @@ export default function Home() {
       <section className="hero" aria-labelledby="hero-title">
         <div className="hero-art">
           <Image
-            src={assetPath("/brand/helmet-illustration.webp")}
-            alt="White helmet illustration with the Santa Barbara Bengals SB mark"
-            width={1536}
-            height={1024}
+            src={assetPath("/brand/helmet-striped.webp")}
+            alt="White Bengals helmet with black stripes and the SB monogram"
+            width={1374}
+            height={1145}
             priority
             sizes="(max-width: 700px) 100vw, 70vw"
           />
@@ -419,6 +420,29 @@ export default function Home() {
             </Link>
           </div>
           <div>
+            <section
+              className="signup-panel"
+              id="mailing-list"
+              aria-labelledby="mailing-list-title"
+            >
+              <h2 id="mailing-list-title">Join our mailing list</h2>
+              <p>
+                Get updates about upcoming clinics, key dates, and more for the
+                2027 Bengals season.
+              </p>
+              <a
+                className="button"
+                href={mailingListUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-describedby="mailing-list-note"
+              >
+                Join the mailing list
+              </a>
+              <p className="form-help" id="mailing-list-note">
+                Opens our 2027 Season Interest form in Google Forms.
+              </p>
+            </section>
             <p className="direct-email" id="contact">
               Email us about registration, coaching, volunteering, sponsorship,
               or donations.

@@ -32,6 +32,7 @@ export function Footer() {
           <Link href="/sponsors/">Become a sponsor</Link>
           <Link href="/about/">Our mission and vision</Link>
           <Link href="/registration/">2027 registration</Link>
+          <Link href="/#mailing-list">Mailing list</Link>
         </div>
         <div>
           <p className="footer-label">Let’s talk football</p>
