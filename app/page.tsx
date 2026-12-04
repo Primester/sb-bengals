@@ -440,7 +440,7 @@ export default function Home() {
                 Join the mailing list
               </a>
               <p className="form-help" id="mailing-list-note">
-                Opens our 2027 Season Interest form in Google Forms.
+                Opens the Bengals mailing-list form in Google Forms.
               </p>
             </section>
             <p className="direct-email" id="contact">

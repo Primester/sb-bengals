@@ -44,7 +44,7 @@ The 2027 fee is $495 with no early bird pricing or late registration fees. The
 signup button at `/registration/` uses the Bengals club link in `lib/registration.ts`.
 Families enter athlete information and complete registration through
 PlayMetrics. The separate mailing-list link on the homepage uses the original
-2027 Season Interest Google Form in `lib/mailing-list.ts`.
+season interest form, now titled Join Our Mailing List, in `lib/mailing-list.ts`.
 
 ## Sponsors and nonprofit
 
