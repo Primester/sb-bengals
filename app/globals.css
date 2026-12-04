@@ -285,16 +285,17 @@ p {
 }
 .hero-art {
   position: absolute;
-  top: 0;
-  right: -6%;
-  bottom: 0;
-  width: 76%;
+  top: 24px;
+  right: 0;
+  bottom: 24px;
+  width: 62%;
 }
 .hero-art img {
   width: 100%;
   height: 100%;
-  object-fit: cover;
-  object-position: 60% center;
+  object-fit: contain;
+  object-position: right center;
+  mask-image: linear-gradient(to right, transparent, black 12%);
   opacity: 0.92;
 }
 .hero-shade {
@@ -1279,10 +1280,6 @@ details[open] .faq-plus:after {
   .hero h1 {
     font-size: 105px;
   }
-  .hero-art {
-    right: 0;
-    width: 72%;
-  }
   .hero-footnote {
     margin-top: 68px;
   }
@@ -1319,8 +1316,8 @@ details[open] .faq-plus:after {
     font-size: 77px;
   }
   .hero-art {
-    width: 83%;
-    right: -15%;
+    width: 74%;
+    right: -9%;
   }
   .hero-intro {
     font-size: 16px;
@@ -1473,8 +1470,8 @@ details[open] .faq-plus:after {
     font-size: 72px;
   }
   .hero-art {
-    width: 94%;
-    right: -30%;
+    width: 82%;
+    right: -16%;
     opacity: 0.8;
   }
   .hero-shade {
@@ -1728,13 +1725,14 @@ details[open] .faq-plus:after {
   .hero-art {
     top: auto;
     bottom: 0;
-    right: -10%;
+    right: 0;
     height: 345px;
-    width: 110%;
+    width: 100%;
     opacity: 1;
   }
   .hero-art img {
-    object-position: 60% 55%;
+    object-position: center bottom;
+    mask-image: none;
   }
   .hero-shade {
     background:

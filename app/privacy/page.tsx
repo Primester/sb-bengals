@@ -16,13 +16,13 @@ export default function Privacy() {
           </p>
           <h1>YOUR INFORMATION.</h1>
           <p className="page-hero-intro">
-            How 2027 registration and earlier season inquiries are handled.
+            How we handle 2027 registration and season inquiries.
           </p>
         </div>
       </section>
       <section className="section section-paper">
         <div className="container prose">
-          <p className="eyebrow">Updated November 25, 2026</p>
+          <p className="eyebrow">Updated December 4, 2026</p>
           <h2>Registration through PlayMetrics</h2>
           <p>
             Families enter and manage athlete information in PlayMetrics. The
@@ -32,18 +32,18 @@ export default function Privacy() {
             </a>{" "}
             for details about how PlayMetrics handles your information.
           </p>
-          <h2>Previously submitted season inquiries</h2>
+          <h2>Season interest form and mailing list</h2>
           <p>
-            The former interest form collected an adult contact’s name, email,
+            The Google interest form asks for an adult contact’s name, email,
             optional phone number, and interest in playing, coaching, or
-            volunteering. Player inquiries could include a date of birth to help
-            discuss 2027 age eligibility.
+            volunteering. A parent or guardian can provide a player’s date of
+            birth for age eligibility questions.
           </p>
-          <h2>Where earlier inquiries are saved</h2>
+          <h2>Where inquiries are saved</h2>
           <p>
-            Earlier inquiries were saved in Google Forms and its linked Google
-            Sheets response file. Access to the response file is restricted to
-            the form owner and authorized Bengals staff.
+            Inquiries are saved in Google Forms and its linked Google Sheets
+            response file. Access to the response file is restricted to the form
+            owner and authorized Bengals staff.
           </p>
           <p>
             Google handles these submissions under its own{" "}
@@ -59,8 +59,8 @@ export default function Privacy() {
           <h2>How we use inquiry information</h2>
           <p>
             The Bengals use inquiry details to respond to you, discuss age
-            eligibility, and share relevant 2027 season information and next
-            steps. Providing a phone number lets the league contact you by phone
+            eligibility, and share 2027 season updates such as clinics and key
+            dates. Providing a phone number lets the league contact you by phone
             about your inquiry; it does not subscribe you to an automated text
             marketing service.
           </p>

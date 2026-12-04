@@ -42,6 +42,25 @@ try {
     }
 
     await page.goto(origin);
+    const stripedHelmet = page.getByRole("img", {
+      name: /white Bengals helmet with black stripes/i,
+    });
+    await stripedHelmet.waitFor();
+    assert.equal(
+      await stripedHelmet.evaluate((image) =>
+        image.decode().then(() => image.naturalWidth > 0),
+      ),
+      true,
+    );
+    const mailingList = page.getByRole("link", {
+      name: "Join the mailing list",
+      exact: true,
+    });
+    assert.match(
+      await mailingList.getAttribute("href"),
+      /^https:\/\/docs\.google\.com\/forms\/d\/e\/[^/]+\/viewform$/,
+    );
+    assert.equal(await mailingList.getAttribute("target"), "_blank");
     await page
       .getByRole("heading", {
         name: "One Community. Every Athlete. Every Path.",

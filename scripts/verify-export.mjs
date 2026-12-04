@@ -21,6 +21,14 @@ for(const page of pages){
 }
 const home = readFileSync(join(root, 'index.html'), 'utf8');
 if (!home.includes('San Marcos High School')) throw new Error('Home field missing');
+if (!home.includes(`src="${base}/brand/helmet-striped.webp"`) ||
+    !existsSync(join(root, 'brand/helmet-striped.webp'))) {
+  throw new Error('The homepage should display the archived striped helmet');
+}
+const mailingListLink = home.match(/<a [^>]*href="https:\/\/docs\.google\.com\/forms\/d\/e\/[^"]+\/viewform"[^>]*>Join the mailing list<\/a>/)?.[0];
+if (!mailingListLink?.includes('target="_blank"')) {
+  throw new Error('The homepage mailing-list link should open the Google interest form in a new tab');
+}
 const registration = readFileSync(join(root, 'registration/index.html'), 'utf8');
 const signupLinks = [...registration.matchAll(/<a [^>]*href="(https:\/\/app\.playmetrics\.com\/signup\?[^"]+)"[^>]*>/g)];
 const reviewBuild = process.env.NEXT_PUBLIC_REVIEW_BUILD === 'true';
